@@ -241,21 +241,21 @@ https://vmttv.dpdns.org/tv360/?id=360-golf
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-tennis
 
-#EXTINF:-1 tvg-id="HBO.vn" group-title="Kênh quốc tế" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/HBO_Asia.png/960px-HBO_Asia.png", HBO
+#EXTINF:-1 tvg-id="HBO.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/N2GbqRGR/IMG-3062.png", HBO
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=09ddfe3d63863cafaeb79d0546b098ab:3de0f38dcf014827dfd5bec38743c6a2
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/hbo.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="CINEMAX.vn" group-title="Kênh quốc tế" tvg-logo="https://i.imgur.com/NzROY7r.png", Cinemax
+#EXTINF:-1 tvg-id="CINEMAX.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/0yM4SxPV/IMG-3063.png", Cinemax
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=acb4c23471063327adc732e283c0847f:e9868f5f473d0fd8699ede48d531c2b0
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/max.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="WarnerTV.vn" group-title="Kênh quốc tế" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Warner_TV_Gray_Logo.png/960px-Warner_TV_Gray_Logo.png", Warner TV
+#EXTINF:-1 tvg-id="WarnerTV.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/xqRFV0QH/IMG-3065.png", Warner TV
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -304,7 +304,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=1071393f8fc237f3a9a28028142110f7:7a0f8c3c72e0ffff811d534c929c57c2
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="CNNINTERNATIONAL.vn" group-title="Kênh quốc tế" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/960px-CNN.svg.png", CNN
+#EXTINF:-1 tvg-id="CNNINTERNATIONAL.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/rK51whyh/IMG-3064.png", CNN
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -364,19 +364,19 @@ https://freem3u.xyz/api/live/play.m3u8?vid=111
 #EXTINF:-1 tvg-id="DaVinci.vn" group-title="Kênh quốc tế" tvg-logo="https://i.imgur.com/eFKbeFy.png", Va Vinci
 https://vmttv.dpdns.org/tv360/?id=davinci-hd
 
-#EXTINF:-1 tvg-id="VINHLONG1.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/5YFsqPx.png", THVL1 HD - Báo và PTTH Vĩnh Long
+#EXTINF:-1 tvg-id="VINHLONG1.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/5YFsqPx.png", Vĩnh Long 1
 https://dethich.pw/thvl1/index.m3u8
 
-#EXTINF:-1 tvg-id="VINHLONG2.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/iluoazf.png", THVL2 HD - Báo và PTTH Vĩnh Long
+#EXTINF:-1 tvg-id="VINHLONG2.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/iluoazf.png", Vĩnh Long 2
 https://dethich.pw/thvl2/index.m3u8
 
-#EXTINF:-1 tvg-id="VINHLONG3.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/OQXEhqu.png", THVL3 HD - Báo và PTTH Vĩnh Long
+#EXTINF:-1 tvg-id="VINHLONG3.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/OQXEhqu.png", Vĩnh Long 3
 https://dethich.pw/thvl3/index.m3u8
 
-#EXTINF:-1 tvg-id="VINHLONG4.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/ARhIkvR.png", THVL4 HD - Báo và PTTH Vĩnh Long
+#EXTINF:-1 tvg-id="VINHLONG4.vn" group-title="Kênh Vĩnh Long" tvg-logo="https://i.imgur.com/ARhIkvR.png", Vĩnh Long 4
 https://dethich.pw/thvl4/index.m3u8
 
-#EXTINF:-1 tvg-id="thvl5hd" group-title="Kênh Vĩnh Long" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a2/THVL5_HD_logo.png/revision/latest/scale-to-width-down/1000?cb=20251206081238&path-prefix=vi", THVL5 HD - Báo và PTTH Vĩnh Long
+#EXTINF:-1 tvg-id="thvl5hd" group-title="Kênh Vĩnh Long" tvg-logo="https://static.wikia.nocookie.net/logos/images/a/a2/THVL5_HD_logo.png/revision/latest/scale-to-width-down/1000?cb=20251206081238&path-prefix=vi", Vĩnh Long 5
 https://dethich.pw/thvl5/index.m3u8
 
 #EXTINF:-1 tvg-id="HTV1.vn" group-title="Kênh HTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png", HTV1
