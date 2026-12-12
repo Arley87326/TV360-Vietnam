@@ -262,28 +262,28 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/max.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=086d09a40bff3a00aa6dd4dbaf9c13b2:34f1908cfe2e05ee060046d40f14aec9
 https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="AXN.vn" group-title="Kênh quốc tế" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/AXN_Asia_White_Logo.png/960px-AXN_Asia_White_Logo.png", AXN
+#EXTINF:-1 tvg-id="AXN.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/KxrgZdN3/IMG-3066.png", AXN
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=9d29f87efdec3c9fab368f724a62ad0e:6f1c09c035eab36323d60d1454db3d20
 https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/axn.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="cinemaworld" group-title="Kênh quốc tế" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Cinema_World_Asia_Logo.png/960px-Cinema_World_Asia_Logo.png", Cinema World
+#EXTINF:-1 tvg-id="cinemaworld" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/mx98fX5/IMG-3067.png", Cinema World
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=ee7915564d7439d09bd3556ffccc87a4:b35e12a75a42a6f9184723a90ff42d9c
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/cinemaworld.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="dreamworks" group-title="Kênh quốc tế" tvg-logo="https://i.imgur.com/N69Cori.png", DreamWorks
+#EXTINF:-1 tvg-id="dreamworks" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/Jw068tF5/IMG-3068.png", DreamWorks
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=67dae20527c63dadaaae609aa91577cb:59328f621d56767bc5ff9404a8940683
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dreamwork.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="CartoonNetwork.HD.vn" group-title="Kênh quốc tế" tvg-logo="https://i.imgur.com/6oXQdBZ.png", Cartoon Network
+#EXTINF:-1 tvg-id="CartoonNetwork.HD.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/Xf0VXqZQ/IMG-3069.png", Cartoon Network
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
@@ -303,6 +303,13 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/ftv.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=1071393f8fc237f3a9a28028142110f7:7a0f8c3c72e0ffff811d534c929c57c2
 https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/bloomberg.smil/manifest.mpd
+
+#EXTINF:-1 tvg-id="DISCOVERY.vn" group-title="Kênh quốc tế" tvg-logo="https://i.imgur.com/2JR5vSZ.png", Discovery Channel
+#EXTVLCOPT:http-user-agent=Dalvik/2.1.0
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb4160ea553a321d899553e4e796fec2:bea5a07157e0c4d17b11ab399517f952
+https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/dsc.smil/manifest.mpd
 
 #EXTINF:-1 tvg-id="CNNINTERNATIONAL.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/rK51whyh/IMG-3064.png", CNN
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
