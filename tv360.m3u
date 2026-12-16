@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://www.open-epg.com/files/vietnam.xml,https://iptv-epg.org/files/epg-vn.xml"
+#EXTM3U x-tvg-url="https://www.open-epg.com/files/vietnam.xml.gz,https://iptv-epg.org/files/epg-vn.xml"
 
 #EXTINF:-1 tvg-id="VTV1.vn" group-title="Kênh VTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png", VTV1
 https://dethich.pw/vtv1/index.m3u8
