@@ -229,15 +229,15 @@ https://vmttv.dpdns.org/tv360/?id=360-the-thao-chau-a
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-cong-thuc-1
 
-#EXTINF:-1 tvg-id="360bundesliga" group-title="Thể thao" tvg-logo="https://i.ibb.co/d0w8JMX2/IMG-2892.png", 360 Bundesliga
+#EXTINF:-1 tvg-id="360Bundesliga.vn" group-title="Thể thao" tvg-logo="https://i.ibb.co/d0w8JMX2/IMG-2892.png", 360 Bundesliga
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-bundesliga
 
-#EXTINF:-1 tvg-id="360golf" group-title="Thể thao" tvg-logo="https://i.ibb.co/FL5NC29d/IMG-2893.webp", 360 Golf
+#EXTINF:-1 tvg-id="360Golf.vn" group-title="Thể thao" tvg-logo="https://i.ibb.co/FL5NC29d/IMG-2893.webp", 360 Golf
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-golf
 
-#EXTINF:-1 tvg-id="360tennis" group-title="Thể thao" tvg-logo="https://i.ibb.co/JRXXyTMJ/IMG-2894.png", 360 Tennis
+#EXTINF:-1 tvg-id="360Tennis.vn" group-title="Thể thao" tvg-logo="https://i.ibb.co/JRXXyTMJ/IMG-2894.png", 360 Tennis
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=360-tennis
 
