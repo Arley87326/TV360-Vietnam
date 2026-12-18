@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://open-epg.com/files/vietnam.xml.gz,https://iptv-epg.org/files/epg-vn.xml,https://epg.lat/files/vn.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_VN1.xml.gz"
+#EXTM3U x-tvg-url="https://open-epg.com/files/vietnam.xml.gz,https://iptv-epg.org/files/epg-vn.xml,https://epg.lat/files/vn.xml.gz,https://free-epg.de/api/epg/rytec/vn.xml.gz"
 
 #EXTINF:-1 tvg-id="VTV1.vn" group-title="Kênh VTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg/960px-Logo_VTV1_-_%C4%90%C3%A0i_Truy%E1%BB%81n_h%C3%ACnh_Vi%E1%BB%87t_Nam.svg.png", VTV1
 https://dethich.pw/vtv1/index.m3u8
@@ -262,7 +262,7 @@ https://s2129134.cdn.mytvnet.vn/pkg20/live_dzones/max.smil/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_key=086d09a40bff3a00aa6dd4dbaf9c13b2:34f1908cfe2e05ee060046d40f14aec9
 https://s7771.cdn.mytvnet.vn/pkg20/live_dzones/wtv.smil/manifest.mpd
 
-#EXTINF:-1 tvg-id="AXN.HD.vn" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/KxrgZdN3/IMG-3066.png", AXN
+#EXTINF:-1 tvg-id="575811" group-title="Kênh quốc tế" tvg-logo="https://i.ibb.co/KxrgZdN3/IMG-3066.png", AXN
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
